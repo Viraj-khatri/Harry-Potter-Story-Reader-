@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Potter Story Reader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>📙Story Reader</h1>
+    <button type="button" id="previosBtn" onclick="prevPage()">👈prev</button>
+    <button type="button" id="forwardBtn" onclick="nextPage()">fwd👉</button>
+    <button type="button" id="plusBtn" onclick="incFont()">➕</button>
+    <button type="button" id="minusBtn" onclick="dcFont()">➖</button>
+    <button type="button" class="dark_lightMd" onclick="toggleDark()">🌙dark/☀️light mode</button>
+    <button type="button" id="read" onclick="readStory()">read🔊</button>
+    <h2 id="bookName">Harry Potter and the Philosopher’s Stone by</h2>
+    <img id="bkImg" src="bookImg.jpg">
+    <b><i><h2 id="authorNm">J.K Rowling</h2></i></b>
+    <b><p id="story"></p></b>
+
+    <script src="sketch.js"></script>
+</body>
+
+</html>

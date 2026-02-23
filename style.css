@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+}
+
+.dark{
+    background-color: black;
+    color: white;
+}
+
+#story{
+    line-height: 40px;
+    letter-spacing: 2px;
+    border: 5px dotted;
+    font-size: 30px;
+    padding: 20px;
+    line-height: 100.5px;
+}
+
+button{
+    height: 100px;
+    width: 150px;
+    font-size: 25px;
+    margin: 30px;
+    border-radius: 60px;
+}
+
+#bkImg{
+    width: 170px;
+    height: 200px;
+}
